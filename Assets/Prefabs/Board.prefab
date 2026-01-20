@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2098540305394473189
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4701860673626429104}
+  - component: {fileID: 7171138486025558864}
+  m_Layer: 0
+  m_Name: Board
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4701860673626429104
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2098540305394473189}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7171138486025558864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2098540305394473189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59fdbd2caf414c94588625199bddca89, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rows: 10
+  cols: 10
+  colorCount: 6
+  A: 4
+  B: 7
+  C: 9
+  cellSizeX: 2.6
+  cellSizeY: 2.6
+  tilePrefab: {fileID: 9042983891806198639, guid: 33085187cc8f3ad40b5a0cafe5a5e404, type: 3}
+  Blue:
+  - {fileID: 21300000, guid: ea2cb77db67139349a7e3a04c92c305c, type: 3}
+  - {fileID: 21300000, guid: 084d6befa6de1a84f9749e613adfaafd, type: 3}
+  - {fileID: 21300000, guid: 1e506abc2eeafa34fbcf0bf6632f4015, type: 3}
+  - {fileID: 21300000, guid: 63bf95bf0b598f94b8bed7a9f0332ba1, type: 3}
+  Green:
+  - {fileID: 21300000, guid: 8b8b2d651d71d4f4a9bed1a5cca4afeb, type: 3}
+  - {fileID: 21300000, guid: 41d3ca344bedb3e45a6961f604509483, type: 3}
+  - {fileID: 21300000, guid: 931fad93f16c6e44b9e58d883d93d620, type: 3}
+  - {fileID: 21300000, guid: 954a61b950723f54b9e2856de442e276, type: 3}
+  Pink:
+  - {fileID: 21300000, guid: 99003bab12d2b5049b974f531bd39732, type: 3}
+  - {fileID: 21300000, guid: fbfc8a3ea5221ab43af6b2e531020810, type: 3}
+  - {fileID: 21300000, guid: 50805140a61fd2040b5df00b88363a3b, type: 3}
+  - {fileID: 21300000, guid: 9dd45b3dead920a438707cdbcb3606f6, type: 3}
+  Purple:
+  - {fileID: 21300000, guid: ab2a98869ee2450478ac318aced4ef4f, type: 3}
+  - {fileID: 21300000, guid: 00b90dc2c76926f4fa83b9e61565f79e, type: 3}
+  - {fileID: 21300000, guid: fb16b5d6adb66634fa9bcb68ee28809d, type: 3}
+  - {fileID: 21300000, guid: 6ed1b59b65168044f8840e0833a17a41, type: 3}
+  Red:
+  - {fileID: 21300000, guid: 95a7890d28b765e4bad378000b41d07e, type: 3}
+  - {fileID: 21300000, guid: 92f5d4a9512dc0a44b80da943c706f72, type: 3}
+  - {fileID: 21300000, guid: d7884a3e1a258df4fae527c6830750ce, type: 3}
+  - {fileID: 21300000, guid: 3d6177096385f5949b9c2a82959b9389, type: 3}
+  Yellow:
+  - {fileID: 21300000, guid: d92e97e0702858644b955d558a59ebf1, type: 3}
+  - {fileID: 21300000, guid: af8509b7d768bf04587d72df082f0752, type: 3}
+  - {fileID: 21300000, guid: d829a72e3940e6f44b5e7967464a0945, type: 3}
+  - {fileID: 21300000, guid: 53f6e45ba95cba246b42212e626d4599, type: 3}
+  initialPoolSize: 150
+  autoFitCamera: 1
+  camPadding: 1.5
